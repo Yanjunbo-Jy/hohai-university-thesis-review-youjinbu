@@ -1,0 +1,7 @@
+interface:
+  display_name: "Hohai University Thesis Review（YouJinBu）"
+  short_description: "Review Hohai theses for format and academic argument."
+  default_prompt: "Use $hohai-university-thesis-review-youjinbu to review this Hohai University thesis or process material."
+
+policy:
+  allow_implicit_invocation: true
