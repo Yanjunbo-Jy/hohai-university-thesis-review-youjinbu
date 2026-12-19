@@ -18,3 +18,7 @@ This project:
   research conclusions.
 
 The audit script reads local files and does not upload thesis content.
+
+The MIT License applies only to the original code and documentation in this
+repository. It does not grant rights to official Hohai University template text,
+official forms, institutional marks, or third-party theses and figures.

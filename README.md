@@ -80,4 +80,6 @@ python scripts/thesis_audit.py "<thesis_directory>"
 
 ## License
 
-本项目采用 MIT License，具体条件见仓库根目录的 `LICENSE` 文件。
+本项目采用 MIT License，具体条件见仓库根目录的 `LICENSE` 文件。MIT License 只适用于
+本仓库的原创代码和说明文档，不授予使用或再分发河海大学官方模板、标准声明文本、
+学校标识或第三方论文及其图表的权利；详见 `NOTICE.md`。
